@@ -196,6 +196,40 @@ p {
   padding-top: 0.15rem;
 }
 
+/* Stats card: a grid of figures */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--panel);
+  overflow: hidden;
+}
+.stats > div {
+  padding: 0.9rem 1.1rem;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+  margin: -1px 0 0 -1px;
+}
+.stats b {
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+.stats span {
+  color: var(--soft);
+  font-size: 0.85rem;
+}
+.stats + .note {
+  margin-top: 0.6rem;
+}
+@media (max-width: 30rem) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 /* Footer */
 footer {
   border-top: 1px solid var(--line);
