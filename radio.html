@@ -32,38 +32,6 @@
         <li><a href="/morse-keys/">morse-keys</a>: Morse code practice from the keyboard, for macOS.</li>
       </ul>
 
-      <h2>Find me</h2>
-      <ul class="list">
-        <li>
-          <div class="row-head">
-            <h3><a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/license.jsp?licKey=5407167">FCC licence</a></h3>
-            <span class="meta">Amateur Extra</span>
-          </div>
-          <p>The official record for NK8E in the FCC's licence database.</p>
-        </li>
-        <li>
-          <div class="row-head">
-            <h3><a href="https://www.qrz.com/db/NK8E">QRZ</a></h3>
-            <span class="meta">qrz.com/db/NK8E</span>
-          </div>
-          <p>Station details and logbook.</p>
-        </li>
-        <li>
-          <div class="row-head">
-            <h3><a href="https://pota.app/#/profile/NK8E">Parks on the Air</a></h3>
-            <span class="meta">POTA</span>
-          </div>
-          <p>My activations, hunter log and awards.</p>
-        </li>
-        <li>
-          <div class="row-head">
-            <h3><a href="https://app.worldradioleague.com/profile/NK8E">World Radio League</a></h3>
-            <span class="meta">WRL</span>
-          </div>
-          <p>Logbook and profile.</p>
-        </li>
-      </ul>
-
       <h2>Parks on the Air stats</h2>
       <div class="stats" id="pota" aria-live="polite">
         <div><b data-k="activator.activations">2</b><span>activations</span></div>
@@ -73,7 +41,7 @@
         <div><b data-k="hunter.qsos">262</b><span>contacts as hunter</span></div>
         <div><b data-k="awards">10</b><span>awards</span></div>
       </div>
-      <p class="note" id="potaNote">From <a href="https://pota.app/#/profile/NK8E">pota.app</a>, as of 1 January 2027.</p>
+      <p class="note" id="potaNote">As of 1 January 2027. <a href="https://pota.app/#/profile/NK8E">My Parks on the Air profile</a></p>
       <script>
         // Fresh numbers from Parks on the Air's public stats. If that fails, the figures written into the page stay.
         fetch('https://api.pota.app/stats/user/NK8E')
@@ -83,14 +51,20 @@
               const v = b.dataset.k.split('.').reduce((o, k) => (o == null ? o : o[k]), d);
               if (Number.isFinite(v)) b.textContent = v.toLocaleString('en-US');
             }
-            document.getElementById('potaNote').innerHTML = 'Live from <a href="https://pota.app/#/profile/NK8E">pota.app</a>.';
+            document.getElementById('potaNote').innerHTML = 'Live numbers. <a href="https://pota.app/#/profile/NK8E">My Parks on the Air profile</a>';
           })
           .catch(() => {});
       </script>
 
       <h2>Recent contacts</h2>
       <iframe class="embed" src="https://logbook.qrz.com/lbstat/NK8E/" title="NK8E's most recent logbook entries on QRZ" height="500" loading="lazy"></iframe>
-      <p class="note">My latest logbook entries, from <a href="https://www.qrz.com/db/NK8E">QRZ</a>.</p>
+      <p class="note">My latest logbook entries. <a href="https://www.qrz.com/db/NK8E">My QRZ page and logbook</a></p>
+
+      <h2>Links</h2>
+      <ul class="plain">
+        <li><a href="https://app.worldradioleague.com/profile/NK8E">World Radio League profile</a></li>
+        <li><a href="https://wireless2.fcc.gov/UlsApp/UlsSearch/license.jsp?licKey=5407167">FCC licence record</a></li>
+      </ul>
     </main>
 
     <footer>
