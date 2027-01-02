@@ -230,6 +230,18 @@ p {
   }
 }
 
+/* Embedded widget from another site */
+.embed {
+  display: block;
+  width: 100%;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff; /* the widget draws on white whatever the site's theme */
+}
+.embed + .note {
+  margin-top: 0.6rem;
+}
+
 /* Footer */
 footer {
   border-top: 1px solid var(--line);
